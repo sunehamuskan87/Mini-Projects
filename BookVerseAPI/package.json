@@ -1,0 +1,33 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "node",
+    "start": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "description": "Node.js, Express and database practice",
+  "dependencies": {
+    "axios": "^1.21.1",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunehamuskan87/backend.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sunehamuskan87/backend/issues"
+  },
+  "homepage": "https://github.com/sunehamuskan87/backend#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
